@@ -1,3 +1,8 @@
 alias ls='ls --color'
 
+alias k=kubectl
+alias kn=kubens
+alias kx=kubectx
+alias kxn='kubectx && kubens'
+
 export PS1='$(oh-my-posh print primary --shell=generic --config ~/.config/oh-my-posh/jg-minimalist.yaml)'
