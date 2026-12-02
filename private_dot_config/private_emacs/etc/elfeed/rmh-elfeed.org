@@ -40,7 +40,6 @@
 ***** https://www.linxlabs.com/category/golang/atom
 ***** http://goz.hexacosa.net/index.rss
 ***** [[https://dave.cheney.net/category/golang/atom][Dave Cheney]]                 :personal:
-      Dave Cheney
 ***** [[https://research.swtch.com/feed.atom][Russ Cox]]                         :personal:
 ***** [[https://eli.thegreenplace.net/feeds/all.atom.xml][Eli Bendersky]]                                                    :personal:
 ***** [[https://mariadesouza.com/category/golang/atom][All Things Tech / Maria DeSouza]]
@@ -67,6 +66,9 @@
 ***** [[http://www.howardabrams.com/index.xml][Howard Abrams]]
 ***** [[https://irreal.org/blog/?feed=rss2][Irreal]]
 ***** [[https://kristofferbalintona.me/index.xml][Kristoffer Balintona]]
+***** [[https://www.emacsnews.com/feed.xml][Timothy Johnson: Emacs News]]                                    :newsletter:
+***** [[https://sachachua.com/blog/category/emacs-news/feed/atom/][Sacha Chua: Emacs News]]                                         :newsletter:
+
 **** Machine Learning                                       :machinelearning:
 ***** [[https://machinelearningmastery.com/feed/][Machine Learning Mastery / Jason Brownlee]]
 ***** [[https://openai.com/blog/rss.xml][OpenAI Blog]]
